@@ -1,0 +1,6 @@
+{
+  "name": "QuickWork",
+  "description": "Smart Employment & Gig Platform connecting job seekers and employers with AI-powered matching, skill gap analysis, resume building, and wallet tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
